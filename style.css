@@ -424,6 +424,51 @@ footer a:hover {
   color: var(--ink);
 }
 
+/* Tampilan handphone */
+@media (max-width: 767.98px) {
+  .container {
+    padding-left: 1.35rem;
+    padding-right: 1.35rem;
+  }
+  .hero {
+    padding-top: 3rem;
+    padding-bottom: 3rem;
+  }
+  .hero h1 {
+    margin-bottom: 1.25rem;
+  }
+  .hero .lead {
+    margin-bottom: 1.75rem;
+  }
+  main section {
+    padding-top: 2.5rem !important;
+    padding-bottom: 2.5rem !important;
+  }
+  .project-card .card-body {
+    padding: 1.35rem;
+  }
+  .project-card .card-footer {
+    padding: 0.9rem 1.35rem;
+    flex-wrap: wrap;
+  }
+  .cert-card {
+    padding: 1.35rem;
+  }
+  .timeline {
+    padding-left: 1.3rem;
+    gap: 2rem;
+  }
+  .timeline-item::before {
+    left: calc(-1.3rem - 4.5px);
+  }
+  .event-list li {
+    padding: 0.7rem 0;
+  }
+  footer .container {
+    gap: 1rem !important;
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
