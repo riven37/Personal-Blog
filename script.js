@@ -1,4 +1,3 @@
-// Ubah data di sini untuk menambah atau mengganti isi
 const keahlian = {
   "Jaringan dan keamanan": [
     "MikroTik",
@@ -64,9 +63,18 @@ document.getElementById("daftarProyek").innerHTML = proyek
 const tombolTema = document.getElementById("tema");
 const root = document.documentElement;
 
+const ikonBulan =
+  '<svg class="ikon-tema" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A8.5 8.5 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z" /></svg>';
+const ikonMatahari =
+  '<svg class="ikon-tema" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" /><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41" /></svg>';
+
 function terapkanTema(gelap) {
   root.dataset.bsTheme = gelap ? "dark" : "light";
-  tombolTema.textContent = gelap ? "Mode terang" : "Mode gelap";
+  tombolTema.innerHTML = gelap ? ikonMatahari : ikonBulan;
+  tombolTema.setAttribute(
+    "aria-label",
+    gelap ? "Aktifkan mode terang" : "Aktifkan mode gelap"
+  );
   tombolTema.setAttribute("aria-pressed", String(gelap));
   localStorage.setItem("tema", gelap ? "dark" : "light");
 }
